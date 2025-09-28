@@ -1,0 +1,39 @@
+/*
+
+-- Plan conspec --
+-- Operational Expenses /medium term/ --
+
+--- Cost of ingredients
+  -- Substrate
+  -- Bags
+  -- Water
+  -- Mycelium
+
+--- Cost of space (rent)
+
+--- Cost of materials warehouse
+  -- Container
+  -- Ventilation
+  -- Temperature control 
+  -- Interior
+
+--- Running cost 
+  -- Electricity
+    -- Heating
+    -- Cooling
+    -- Lightning
+  -- Water
+  -- Internet
+
+--- Transport cost
+
+
+-- Advertisement (?)
+-- Additional Busyness Expenses (?)
+-- Packaging (?)
+-- /BIO?/ Certification (?)
+-- Company fees (?)
+
+/----------------- Total price per KG (plot price per KG vs yield) --------------------/
+
+*/
